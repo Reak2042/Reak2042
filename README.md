@@ -31,7 +31,6 @@
 - 🏆 **Achievement:** **Champion** at the **MIS Datazone 2026 Competition** (Paragon International University)
 - 🚀 **Featured Work:** Smart IoT waste management prototypes, KHQR web payment systems, and interactive study tools
 - 🤖 **Tech Focus:** Machine Learning & AI, Business Intelligence, Applied Data Analysis, and ESP32 IoT Prototyping
-- ⚡ **Fun Fact:** When I'm not analyzing datasets or wiring breadboards, you'll find me on the badminton court 🏸
 
 <br clear="both"/>
 
