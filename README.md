@@ -29,7 +29,7 @@
 - 🎓 **Education:** Data Science & Engineering (DSE) Undergraduate @ **Royal University of Phnom Penh (RUPP)**
 - 💼 **Current Role:** Operations & Data Assistant @ **Cocoonin** (POS analytics, KPI tracking, & catalog operations)
 - 🏆 **Achievement:** **Champion** at the **MIS Datazone 2026 Competition** (Paragon International University)
-- 🚀 **Featured Work:** Smart IoT waste management prototypes, KHQR web payment systems, and interactive study tools
+- 🚀 **Featured Work:** Smart IoT waste management prototypes, and interactive study tools
 - 🤖 **Tech Focus:** Machine Learning & AI, Business Intelligence, Applied Data Analysis, and ESP32 IoT Prototyping
 
 <br clear="both"/>
